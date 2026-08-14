@@ -1,0 +1,98 @@
+{
+  "site": {
+    "name": "VOTRE NOM",
+    "role": "Backend Developer · AI Creator · Web Entrepreneur",
+    "headline": "Je transforme des idées en expériences web qui marquent.",
+    "intro": "Je conçois des architectures backend solides, des interfaces frontend modernes et des contenus visuels créés avec l’IA.",
+    "email": "votre@email.com",
+    "whatsapp": "",
+    "location": "Afrique francophone"
+  },
+  "skills": [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "Backend",
+    "API REST",
+    "Bases de données",
+    "UI/UX",
+    "IA générative",
+    "VEO / vidéo IA",
+    "Automatisation"
+  ],
+  "projects": [
+    {
+      "title": "Plateforme web",
+      "desc": "Application web moderne avec architecture frontend/backend et expérience responsive.",
+      "tags": [
+        "JavaScript",
+        "API",
+        "Backend"
+      ],
+      "image": ""
+    },
+    {
+      "title": "AI Creator Studio",
+      "desc": "Création de contenus et vidéos publicitaires avec des workflows IA.",
+      "tags": [
+        "IA",
+        "Vidéo",
+        "Création"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Business digital",
+      "desc": "Solution orientée conversion pour présenter une offre et générer des demandes.",
+      "tags": [
+        "Landing page",
+        "Conversion"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Projet sur mesure",
+      "desc": "Développement d'une solution personnalisée selon les besoins du client.",
+      "tags": [
+        "Sur mesure",
+        "Web"
+      ],
+      "image": ""
+    }
+  ],
+  "offers": [
+    {
+      "title": "Site vitrine premium",
+      "price": "À partir de 75 000 FCFA",
+      "desc": "Un site rapide, responsive et conçu pour présenter votre activité.",
+      "features": [
+        "Design premium",
+        "Responsive mobile",
+        "SEO de base",
+        "Mise en ligne"
+      ]
+    },
+    {
+      "title": "Application web",
+      "price": "Sur devis",
+      "desc": "Une application pensée autour de votre besoin métier.",
+      "features": [
+        "Frontend",
+        "Backend & API",
+        "Base de données",
+        "Déploiement"
+      ]
+    },
+    {
+      "title": "Création IA",
+      "price": "Sur devis",
+      "desc": "Création de contenus visuels et vidéos publicitaires avec l'IA.",
+      "features": [
+        "Concept créatif",
+        "Prompts professionnels",
+        "Vidéos IA",
+        "Optimisation publicitaire"
+      ]
+    }
+  ]
+}
