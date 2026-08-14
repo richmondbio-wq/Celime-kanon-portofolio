@@ -1,0 +1,60 @@
+backend:
+  name: github
+  repo: VOTRE_COMPTE/VOTRE_REPOSITORY
+  branch: main
+  # L'authentification GitHub nécessite un OAuth proxy/serverless.
+  # Une fois configuré, Decap permet de modifier le contenu et d'envoyer
+  # les médias directement dans le dépôt.
+
+media_folder: "assets/images/uploads"
+public_folder: "/assets/images/uploads"
+
+collections:
+  - name: "site"
+    label: "Paramètres du site"
+    files:
+      - file: "content/site.json"
+        label: "Contenu principal"
+        name: "general"
+        format: "json"
+        fields:
+          - label: "Informations"
+            name: "site"
+            widget: "object"
+            fields:
+              - {label: "Nom", name: "name", widget: "string"}
+              - {label: "Rôle", name: "role", widget: "string"}
+              - {label: "Titre principal", name: "headline", widget: "string"}
+              - {label: "Présentation", name: "intro", widget: "text"}
+              - {label: "Email", name: "email", widget: "string"}
+              - {label: "WhatsApp", name: "whatsapp", widget: "string", required: false}
+              - {label: "Localisation", name: "location", widget: "string"}
+
+          - label: "Compétences"
+            name: "skills"
+            widget: "list"
+            field: {label: "Compétence", name: "skill", widget: "string"}
+
+          - label: "Projets"
+            name: "projects"
+            widget: "list"
+            fields:
+              - {label: "Titre", name: "title", widget: "string"}
+              - {label: "Description", name: "desc", widget: "text"}
+              - label: "Technologies / tags"
+                name: "tags"
+                widget: "list"
+                field: {label: "Tag", name: "tag", widget: "string"}
+              - {label: "Image", name: "image", widget: "image", required: false}
+
+          - label: "Offres"
+            name: "offers"
+            widget: "list"
+            fields:
+              - {label: "Titre", name: "title", widget: "string"}
+              - {label: "Prix", name: "price", widget: "string"}
+              - {label: "Description", name: "desc", widget: "text"}
+              - label: "Avantages"
+                name: "features"
+                widget: "list"
+                field: {label: "Avantage", name: "feature", widget: "string"}
