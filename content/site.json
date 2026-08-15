@@ -1,18 +1,18 @@
 {
   "site": {
-    "name": "VOTRE NOM",
+    "name": "Célime KANON",
     "role": "Backend Developer · AI Creator · Web Entrepreneur",
     "headline": "Je transforme des idées en expériences web qui marquent.",
     "intro": "Je conçois des architectures backend solides, des interfaces frontend modernes et des contenus visuels créés avec l’IA.",
-    "email": "votre@email.com",
+    "email": "@gmail.com",
     "whatsapp": "",
-    "location": "Afrique francophone"
+    "location": "Bénin"
   },
   "skills": [
     "HTML5",
     "CSS3",
     "JavaScript",
-    "Backend",
+    "node.js",
     "API REST",
     "Bases de données",
     "UI/UX",
